@@ -2,7 +2,7 @@
   "name": "claude-builders-bounty",
   "version": "1.0.0",
   "scripts": {
-    "build": "echo 'static site'",
-    "start": "echo 'static site'"
+    "build": "node init && echo 'static site'",
+    "start": "node init && echo 'static site'"
   }
 }
